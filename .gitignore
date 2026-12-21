@@ -1,0 +1,39 @@
+# Dataset (MNIST CSV is large; do not publish it)
+dataset/
+
+# PyCharm project settings
+.idea/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Model artifacts (if generated later)
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
