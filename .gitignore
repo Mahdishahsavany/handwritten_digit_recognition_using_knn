@@ -37,3 +37,15 @@ ENV/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Other editors
+.vscode/
+
+# Downloaded data and caches
+*.csv
+*.npy
+*.npz
+scikit_learn_data/
+
+# Archives
+*.zip
